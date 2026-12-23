@@ -1,6 +1,8 @@
 'use client'
+import InfiniteCarousal from "@/components/InfiniteCarousal";
 import TextReveal from "@/components/TextReveal";
 import { useRef } from "react";
+import {projects} from '@/data/projects'
 
 function Home() {
   const triggerRef = useRef(null)
@@ -15,17 +17,8 @@ function Home() {
   }
 
   return (
-    <main className="min-h-[300vh] w-full p-10">
-      <div onPointerEnter={handleHoverEnter} 
-       onPointerLeave={handlHoverLeave} className="h-[8rem] w-[12rem] bg-red-400"></div>
-      <TextReveal
-      ref={triggerRef}
-        className="text-[5rem]"
-        splitBy="chars"
-        trigger="manual"
-      >
-        Hello Everyone
-      </TextReveal>
+    <main className="h-screen flex items-start pt-[5rem] w-full p-10">  
+    <InfiniteCarousal projects={projects}/>
     </main>
   );
 }
