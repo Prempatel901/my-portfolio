@@ -27,8 +27,8 @@ h2,p,h4{
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background:#F1F1EF ;
+    --foreground:#0a0a0a ;
   }
 }
 

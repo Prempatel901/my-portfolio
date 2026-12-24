@@ -42,10 +42,28 @@ function InfiniteCarousal({ projects = [] }) {
     return (
         <div
             style={{
-                padding: `${TRACK_H * 0.2}px 0 24px`
+                padding: `${TRACK_H} px 0 24px`
             }}
             className="overflow-hidden"
         >
+            <div className="pb-[5rem] pt-5 px-5 md:px-10 lg:px-12 border-t border-black/15">
+                <span className="
+                            text-[10px]
+                            tracking-[0.2em]
+                            text-black/40
+                        ">
+                    02 — EXPERTISE
+                </span>
+
+                <h1 className="
+                            mt-5
+                            text-4xl md:text-6xl
+                            tracking-[-0.06em]
+                            font-medium
+                        ">
+                    Projects
+                </h1>
+            </div>
             <div
                 ref={trackRef}
                 style={{

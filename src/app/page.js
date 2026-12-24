@@ -1,26 +1,40 @@
-'use client'
-import InfiniteCarousal from "@/components/InfiniteCarousal";
-import TextReveal from "@/components/TextReveal";
-import { useRef } from "react";
-import {projects} from '@/data/projects'
+
+'use client';
+
+import FooterPage from '@/components/FooterPage';
+import InfiniteCarousal from '@/components/InfiniteCarousal';
+import Navbar from '@/components/Navbar';
+import Skills from '@/components/SkillPage';
+
+import { projects } from '@/data/projects';
 
 function Home() {
-  const triggerRef = useRef(null)
-
-
-  const handleHoverEnter = ()=>{
-    triggerRef.current?.play()
-  }
-
-  const handlHoverLeave = ()=>{
-    triggerRef.current?.reverse()
-  }
-
   return (
-    <main className="h-screen flex items-start pt-[5rem] w-full p-10">  
-    <InfiniteCarousal projects={projects}/>
+    <main className="
+      relative
+      min-h-screen
+      w-full
+      overflow-x-clip
+      flex flex-col
+    ">
+
+      <Navbar />
+
+      {/* FIRST SECTION */}
+      <section className="w-full pt-[2rem]">
+        <Skills />
+      </section>
+
+      {/* SECOND SECTION */}
+      <section id='projects' className="w-full">
+        <InfiniteCarousal projects={projects} />
+      </section>
+      <section id='contact'>
+        <FooterPage/>
+      </section>
+
     </main>
   );
 }
 
-export default  Home
+export default Home;
