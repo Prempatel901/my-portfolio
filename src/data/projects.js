@@ -1,104 +1,54 @@
 
 export const projects = [
-  {
+  
+{
     id: 1,
-    slug: "archive-ff24",
+    slug: "blogify",
     number: "01",
-    title: "Archive FF24",
-    subtitle: "Explore the Collection",
-    category: "Fashion Film",
-    year: "2024",
-    role: "Direction, Art Direction",
+    title: "Blogify",
+    subtitle: "Editorial Publishing & Content Platform",
+    category: "Full Stack Web App",
+    year: "2026",
+    role: "Full Stack Development, UI Architecture",
     description:
-      "A cinematic exploration of form and void. The FF24 archive collection pushes boundaries between silhouette and stillness.",
+      "A structured publishing and reading platform built for multi-category articles across tech, startups, lifestyle, and finance.",
     longDescription:
-      "Shot across three continents over six months, FF24 represents a turning point in how we document seasonal garments—treating every frame as an architectural study in shadow and fabric.",
-    coverImage:
-      "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80",
-    heroImage:
-      "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1600&q=90",
+      "Blogify organizes long-form posts, category filtering, and clean reading views around a structured article dataset with responsive layouts and fast navigation.",
+    coverImage: "/blogify-1.png",
+    heroImage: "/blogify-1.png",
     gallery: [
-      "https://images.unsplash.com/photo-1509631179647-0177331693ae?w=800&q=80",
-      "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=80",
-      "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=800&q=80",
-      "https://images.unsplash.com/photo-1483985988355-763728e1935b?w=800&q=80",
+      "/blogify-2.jpg.png",
+      "/blogify-3.jpg.png",
+      "/blogify-4.jpg.png",
+      "/blogify-5.jpg.png",
+      "/blogify-6.jpg.png",
     ],
-    tags: ["Editorial", "Archive", "Film"],
+    tags: ["React", "Node.js", "Content Platform", "Full Stack"],
   },
   {
     id: 2,
-    slug: "monolith-pavilion",
+    slug: "nexacart",
     number: "02",
-    title: "Monolith Pavilion",
-    subtitle: "Concrete & Daylight",
-    category: "Architecture",
-    year: "2024",
-    role: "Spatial Photography, Creative Direction",
+    title: "NexaCart",
+    subtitle: "Commerce Storefront & Cart System",
+    category: "E-Commerce",
+    year: "2026",
+    role: "Full Stack Development, Auth & API Integration",
     description:
-      "A study of brutalist geometry and shifting solar angles inside a coastal exhibition pavilion.",
+      "A full-stack e-commerce storefront featuring product discovery, persistent cart state, JWT cookie authentication, and order workflows.",
     longDescription:
-      "Documented from dawn to dusk across solstices, Monolith Pavilion examines how raw board-formed concrete softens under coastal haze while anchoring public sculpture.",
-    coverImage:
-      "https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=800&q=80",
-    heroImage:
-      "https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=1600&q=90",
+      "NexaCart pairs a React and Axios client with Express backend endpoints for session/cookie auth, cart mutations, and payment order processing.",
+    coverImage: "/nexa-1.jpg.png",
+    heroImage: "/nexa-1.jpg.png",
     gallery: [
-      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80",
-      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
-      "https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=800&q=80",
-      "https://images.unsplash.com/photo-1513694203232-719a280e022f?w=800&q=80",
+      "/nexa-2.jpg.png",
+      "/nexa-3.jpg.png",
+      "/nexa-4.jpg.png",
+      "/nexa-5.jpg.png",
+      "/nexa-6.jpg.png",
+      "/nexa-7.jpg.png",
     ],
-    tags: ["Architecture", "Brutalism", "Spatial"],
-  },
-  {
-    id: 3,
-    slug: "kinetix-sound-lab",
-    number: "03",
-    title: "Kinetix Sound Lab",
-    subtitle: "Tactile Audio Hardware",
-    category: "Product Design",
-    year: "2025",
-    role: "Brand Identity, Campaign Direction",
-    description:
-      "Industrial launch campaign for a modular synthesizer engineered for live spatial performance.",
-    longDescription:
-      "Combining machined aluminum enclosures with generative light feedback, Kinetix Sound Lab pairs studio-grade signal routing with an intuitive stage interface.",
-    coverImage:
-      "https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?w=800&q=80",
-    heroImage:
-      "https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?w=1600&q=90",
-    gallery: [
-      "https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=800&q=80",
-      "https://images.unsplash.com/photo-1563330232-57114mc?w=800&q=80",
-      "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=800&q=80",
-      "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&q=80",
-    ],
-    tags: ["Hardware", "Audio", "Campaign"],
-  },
-  {
-    id: 4,
-    slug: "solstice-nocturne",
-    number: "04",
-    title: "Solstice Nocturne",
-    subtitle: "After-Hours Monograph",
-    category: "Editorial",
-    year: "2024",
-    role: "Art Direction, Typography",
-    description:
-      "Limited-run print monograph capturing underground listening rooms and late-night transit.",
-    longDescription:
-      "Printed on uncoated black and warm newsprint stocks, Solstice Nocturne translates high-grain 35mm night exposures into a tactile pacing system.",
-    coverImage:
-      "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=800&q=80",
-    heroImage:
-      "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=1600&q=90",
-    gallery: [
-      "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=800&q=80",
-      "https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?w=800&q=80",
-      "https://images.unsplash.com/photo-1533174072543-7a2d697716a3?w=800&q=80",
-      "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=800&q=80",
-    ],
-    tags: ["Print", "Night", "Monograph"],
+    tags: ["React", "Express", "JWT Auth", "E-Commerce"],
   },
   {
     id: 5,
