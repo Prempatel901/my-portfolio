@@ -42,7 +42,7 @@ export const projects = [
       "NexaCart pairs a React and Axios client with Express backend endpoints for session/cookie auth, cart mutations, and payment order processing.",
     coverImage: "/nexa-1.jpg.png",
     heroImage: "/nexa-1.jpg.png",
-    liveUrl: "https://nexa-cart-mtgw145zn-self-learner4.vercel.app/",
+    liveUrl: "https://nexa-cart-pi.vercel.app/",
     codeUrl: "https://github.com/Prempatel901",
     gallery: [
       "/nexa-2.jpg.png",
