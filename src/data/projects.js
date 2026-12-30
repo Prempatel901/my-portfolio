@@ -16,6 +16,8 @@ export const projects = [
       "Blogify organizes long-form posts, category filtering, and clean reading views around a structured article dataset with responsive layouts and fast navigation.",
     coverImage: "/blogify-1.png",
     heroImage: "/blogify-1.png",
+    liveUrl: "https://blog-project-tau-eight-13.vercel.app/",
+    codeUrl: "https://github.com/Prempatel901",
     gallery: [
       "/blogify-2.jpg.png",
       "/blogify-3.jpg.png",
@@ -23,7 +25,7 @@ export const projects = [
       "/blogify-5.jpg.png",
       "/blogify-6.jpg.png",
     ],
-    tags: ["React", "Node.js", "Content Platform", "Full Stack"],
+    tags: ["React", "Node.js", "Content Platform", "Full Stack","Admin Panal"],
   },
   {
     id: 2,
@@ -40,6 +42,8 @@ export const projects = [
       "NexaCart pairs a React and Axios client with Express backend endpoints for session/cookie auth, cart mutations, and payment order processing.",
     coverImage: "/nexa-1.jpg.png",
     heroImage: "/nexa-1.jpg.png",
+    liveUrl: "https://nexa-cart-mtgw145zn-self-learner4.vercel.app/",
+    codeUrl: "https://github.com/Prempatel901",
     gallery: [
       "/nexa-2.jpg.png",
       "/nexa-3.jpg.png",
@@ -48,106 +52,87 @@ export const projects = [
       "/nexa-6.jpg.png",
       "/nexa-7.jpg.png",
     ],
-    tags: ["React", "Express", "JWT Auth", "E-Commerce"],
+    tags: ["Full Stack", "Express", "JWT Auth", "E-Commerce","Google Authentication","Razorpay"],
   },
-  {
-    id: 5,
-    slug: "atelier-verre",
-    number: "05",
-    title: "Atelier Verre",
-    subtitle: "Blown Glass Objects",
-    category: "Object Design",
-    year: "2025",
-    role: "Creative Direction, Set Design",
-    description:
-      "A sculptural tableware series exploring optical refraction, smoked pigments, and hand-blown asymmetry.",
-    longDescription:
-      "Developed alongside master glassblowers, each vessel balances delicate wall thickness with heavy optical bases designed to catch low dining light.",
-    coverImage:
-      "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=800&q=80",
-    heroImage:
-      "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=1600&q=90",
-    gallery: [
-      "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=800&q=80",
-      "https://images.unsplash.com/photo-1540518614846-7eded433c457?w=800&q=80",
-      "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=800&q=80",
-      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800&q=80",
-    ],
-    tags: ["Objects", "Glass", "Interior"],
-  },
-  {
-    id: 6,
-    slug: "terra-index",
-    number: "06",
-    title: "Terra Index",
-    subtitle: "Interactive Climate Atlas",
-    category: "Digital Experience",
-    year: "2025",
-    role: "Design Systems, Motion Direction",
-    description:
-      "WebGL-powered editorial atlas mapping watershed shifts, soil restoration, and regional forestry.",
-    longDescription:
-      "Built for researchers and policy editors, Terra Index pairs scrollytelling timelines with verifiable telemetry layers without sacrificing visual clarity.",
-    coverImage:
-      "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&q=80",
-    heroImage:
-      "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1600&q=90",
-    gallery: [
-      "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=800&q=80",
-      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
-      "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800&q=80",
-      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&q=80",
-    ],
-    tags: ["WebGL", "Data", "Editorial"],
-  },
-  {
-    id: 7,
-    slug: "maison-nord-ss25",
-    number: "07",
-    title: "Maison Nord SS25",
-    subtitle: "Technical Outerwear Study",
-    category: "Fashion Film",
-    year: "2025",
-    role: "Direction, Styling",
-    description:
-      "Wind-tunnel and coastal movement study testing seam-sealed membranes and modular layering.",
-    longDescription:
-      "Filmed in high-speed slow motion, Maison Nord SS25 highlights how utility shells respond to gusting weather while keeping tailored proportions intact.",
-    coverImage:
-      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
-    heroImage:
-      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=1600&q=90",
-    gallery: [
-      "https://images.unsplash.com/photo-1445205170230-053b83016050?w=800&q=80",
-      "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800&q=80",
-      "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=800&q=80",
-      "https://images.unsplash.com/photo-1551232864-3f0890e580d9?w=800&q=80",
-    ],
-    tags: ["Outerwear", "Motion", "SS25"],
-  },
-  {
-    id: 8,
-    slug: "forma-gallery-tokyo",
-    number: "08",
-    title: "Forma Gallery Tokyo",
-    subtitle: "Exhibition Identity & Wayfinding",
-    category: "Brand & Space",
+{
+    id: 3,
+    slug: "insta-clone",
+    number: "03",
+    title: "Insta Clone",
+    subtitle: "Full-Stack Social Media App",
+    category: "Full-Stack Web App",
     year: "2026",
-    role: "Identity, Environmental Graphics",
+    role: "Full-Stack Development, UI/UX",
     description:
-      "Bilingual signage, catalog grid, and digital ticketing system for a contemporary sculpture space.",
+      "A full-stack Instagram clone with authentication, post feeds, likes, comments, and real-time user interactions.",
     longDescription:
-      "Anchored by a strict modular ratio shared between gallery walls and mobile passes, Forma Gallery Tokyo unifies physical arrival with online archive access.",
+      "Engineered both frontend and backend from scratch to deliver a seamless social experience, featuring secure user authentication, image uploads, dynamic feeds, follow/unfollow logic, and responsive design.",
     coverImage:
-      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
+      "/insta2.png",
     heroImage:
-      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1600&q=90",
+      "/insta2.png",
+    liveUrl: "https://insta-clone.vercel.app",
+    codeUrl: "https://github.com/Prempatel901",
     gallery: [
-      "https://images.unsplash.com/photo-1518998053901-5348d3961a04?w=800&q=80",
-      "https://images.unsplash.com/photo-1577720643272-265f096b8c4e?w=800&q=80",
-      "https://images.unsplash.com/photo-1561214115-f2f134cc4912?w=800&q=80",
-      "https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=800&q=80",
+      "/insta3.png",
+      "/insta4.png",
+      "/insta5.png",
+      "/inst1.png",
     ],
-    tags: ["Identity", "Wayfinding", "Exhibition"],
+    tags: ["Full-Stack", "Social Media", "Frontend & Backend",],
   },
-];
+  {
+    id: 4,
+    slug: "zeno-chatbot",
+    number: "04",
+    title: "Zeno",
+    subtitle: "AI Conversational Chatbot",
+    category: "AI & Automation",
+    year: "2025",
+    role: "AI Integration, Full-Stack Development",
+    description:
+      "An intelligent conversational chatbot designed for fast, context-aware responses and a clean chat interface.",
+    longDescription:
+      "Built Zeno to provide real-time, natural conversations with a minimal and intuitive UI. Features prompt handling, smooth message streaming, and responsive layouts optimized for both desktop and mobile.",
+    coverImage:
+      "/zeno3.png",
+    heroImage:
+      "/zeno1.png",
+    liveUrl: "https://zeno-psi-weld.vercel.app",
+    codeUrl: "https://github.com/Prempatel901",
+    gallery: [
+      "/zeno5.png",
+      "/zeno4.png",
+      "/zeno3.png",
+      "/zeno2.png",
+    ],
+    tags: ["AI", "Chatbot", "Full-Stack","Gemini API"],
+  },
+ {
+    id: 5,
+    slug: "weather-app",
+    number: "05",
+    title: "Weather App",
+    subtitle: "Real-Time Weather Dashboard",
+    category: "Frontend Web App",
+    year: "2026",
+    role: "Frontend Development, API Integration",
+    description:
+      "A fast, responsive weather dashboard built with Vite that fetches real-time forecasts, temperature, humidity, and wind data.",
+    longDescription:
+      "Developed a lightweight and snappy weather application using Vite and live weather API integration. Users can search any city to view current atmospheric conditions, humidity levels, wind speeds, and dynamic UI updates in a clean, minimal interface.",
+    coverImage:
+      "/weather.png",
+    heroImage:
+      "/weather.png",
+    liveUrl: "https://weather-lovat-phi.vercel.app/",
+    codeUrl: "https://github.com/Prempatel901",
+    gallery: [
+      "/weather1.png",
+      "https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?w=800&q=80",
+      "https://images.unsplash.com/photo-1561484930-998b6a7b22e8?w=800&q=80",
+      "https://images.unsplash.com/photo-1580193769210-b8d1c049a7d9?w=800&q=80",
+    ],
+    tags: ["React.js", "Weather API", "Frontend"],
+  }
+]

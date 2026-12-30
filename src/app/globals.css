@@ -2,38 +2,102 @@
 @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap');
 @import "tailwindcss";
 
-/* @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap'); */
+@custom-variant dark (&:where(.dark, .dark *));
 
-h1,span,h3{
-  font-family: "JetBrains Mono", monospace;
+:root,
+[data-theme="light"] {
+  --bg-primary: #F1F1EF;
+  --bg-secondary: #E7E7E2;
+  --bg-elevated: #FFFFFF;
+  --bg-nav: rgba(241, 241, 239, 0.85);
+  --bg-footer: #EAEAE5;
+  --text-primary: #111111;
+  --text-secondary: rgba(17, 17, 17, 0.64);
+  --text-muted: rgba(17, 17, 17, 0.42);
+  --border-subtle: rgba(17, 17, 17, 0.1);
+  --border-strong: rgba(17, 17, 17, 0.24);
+  --surface-hover: rgba(17, 17, 17, 0.04);
+  --pill-bg: rgba(17, 17, 17, 0.055);
+  --watermark: rgba(17, 17, 17, 0.035);
+  --transition-strip: #111111;
+  --background: var(--bg-primary);
+  --foreground: var(--text-primary);
 }
 
-h2,p,h4{
-  font-family: "Inter", sans-serif;
-}
-
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+[data-theme="dark"] {
+  --bg-primary: #0B0B0D;
+  --bg-secondary: #121216;
+  --bg-elevated: #16161B;
+  --bg-nav: rgba(11, 11, 13, 0.82);
+  --bg-footer: #0F0F12;
+  --text-primary: #F4F4F0;
+  --text-secondary: rgba(244, 244, 240, 0.68);
+  --text-muted: rgba(244, 244, 240, 0.42);
+  --border-subtle: rgba(244, 244, 240, 0.11);
+  --border-strong: rgba(244, 244, 240, 0.26);
+  --surface-hover: rgba(244, 244, 240, 0.05);
+  --pill-bg: rgba(244, 244, 240, 0.08);
+  --watermark: rgba(244, 244, 240, 0.035);
+  --transition-strip: #16161B;
+  --background: var(--bg-primary);
+  --foreground: var(--text-primary);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background:#F1F1EF ;
-    --foreground:#0a0a0a ;
-  }
+h1, span, h3 {
+  font-family: "JetBrains Mono", monospace;
+}
+
+h2, p, h4 {
+  font-family: "Inter", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: "Inter", Arial, Helvetica, sans-serif;
+  transition: background-color 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+              color 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Smooth theme transition for borders and surfaces */
+*, *::before, *::after {
+  transition-property: border-color;
+  transition-duration: 0.35s;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+::selection {
+  background-color: var(--text-primary);
+  color: var(--bg-primary);
 }

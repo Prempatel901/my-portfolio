@@ -1,11 +1,8 @@
-
 'use client';
 
 import FooterPage from '@/components/FooterPage';
 import InfiniteCarousal from '@/components/InfiniteCarousal';
-import Navbar from '@/components/Navbar';
 import Skills from '@/components/SkillPage';
-
 import { projects } from '@/data/projects';
 
 function Home() {
@@ -16,23 +13,23 @@ function Home() {
       w-full
       overflow-x-clip
       flex flex-col
+      bg-[var(--bg-primary)]
+      text-[var(--text-primary)]
     ">
-
-      <Navbar />
-
-      {/* FIRST SECTION */}
-      <section className="w-full pt-[2rem]">
+      {/* HERO & SKILLS */}
+      <section className="w-full pt-[68px] md:pt-[76px]">
         <Skills />
       </section>
 
-      {/* SECOND SECTION */}
-      <section id='projects' className="w-full">
+      {/* PROJECTS CAROUSEL */}
+      <section id="projects" className="w-full">
         <InfiniteCarousal projects={projects} />
       </section>
-      <section id='contact'>
-        <FooterPage/>
-      </section>
 
+      {/* CONTACT / FOOTER */}
+      <section id="contact" className="w-full">
+        <FooterPage />
+      </section>
     </main>
   );
 }

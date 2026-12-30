@@ -2,15 +2,15 @@
 
 import React, { useRef } from 'react'
 import TextReveal from './TextReveal'
-import gsap from 'gsap'
+import gsap from '@/libs/gsap'
 import useViewTransition from '@/hooks/useViewTransition'
 
-const SCALE = 1.20
+const SCALE = 1.16
 
 function getBaseSize() {
     if (typeof window === 'undefined') return { w: 400, h: 520 }
-    if (window.innerWidth < 640) return { w: 260, h: 340 }
-    if (window.innerWidth < 1024) return { w: 320, h: 420 }
+    if (window.innerWidth < 640) return { w: 250, h: 330 }
+    if (window.innerWidth < 1024) return { w: 310, h: 410 }
     return { w: 400, h: 520 }
 }
 
@@ -35,14 +35,14 @@ function CarouselCard({
         gsap.to(cardRef.current, {
             width: w * SCALE,
             height: h * SCALE,
-            duration: 0.35,
+            duration: 0.4,
             ease: 'power3.out',
             overwrite: 'auto'
         })
 
         gsap.to(imgRef.current, {
-            scale: 1.4,
-            duration: 0.47,
+            scale: 1.18,
+            duration: 0.55,
             ease: 'power3.out',
             overwrite: 'auto'
         })
@@ -60,14 +60,14 @@ function CarouselCard({
         gsap.to(cardRef.current, {
             width: w,
             height: h,
-            duration: 0.25,
+            duration: 0.3,
             ease: 'power3.out',
             overwrite: 'auto'
         })
 
         gsap.to(imgRef.current, {
             scale: 1,
-            duration: 0.42,
+            duration: 0.45,
             ease: 'power3.out',
             overwrite: 'auto'
         })
@@ -84,6 +84,7 @@ function CarouselCard({
     return (
         <div
             ref={cardRef}
+            data-cursor="view"
             onClick={handleClick}
             onMouseEnter={onEnter}
             onMouseLeave={onLeave}
@@ -92,33 +93,33 @@ function CarouselCard({
                 overflow: 'visible',
                 cursor: 'pointer'
             }}
-            className="relative w-[260px] h-[340px] sm:w-[320px] sm:h-[420px] lg:w-[400px] lg:h-[520px]"
+            className="group relative w-[250px] h-[330px] sm:w-[310px] sm:h-[410px] lg:w-[400px] lg:h-[520px]"
         >
             <div
-                style={{ bottom: 'calc(100% + 0.75rem)' }}
-                className="titlePanel absolute left-0 pointer-events-none flex flex-col gap-1 md:gap-[1rem]"
+                style={{ bottom: 'calc(100% + 0.65rem)' }}
+                className="titlePanel absolute left-0 pointer-events-none flex flex-col gap-1 md:gap-2"
             >
                 <div className="md:hidden">
-                    <h3 className="text-sm text-neutral-500">{project.number}</h3>
-                    <h3 className="text-base font-medium text-[#010101]">{project.title}</h3>
+                    <h3 className="text-xs font-mono text-[var(--text-muted)]">{project.number}</h3>
+                    <h3 className="text-sm font-medium text-[var(--text-primary)]">{project.title}</h3>
                 </div>
 
-                <div className="hidden md:flex md:flex-col md:gap-[1rem]">
+                <div className="hidden md:flex md:flex-col md:gap-2">
                     <TextReveal ref={numberRef} trigger="manual" splitBy="chars">
-                        <h3 className="text-xl lg:text-[1.5rem] text-[#010101]">
+                        <h3 className="text-base lg:text-xl font-mono text-[var(--text-muted)]">
                             {project.number}
                         </h3>
                     </TextReveal>
 
                     <TextReveal ref={titleRef} trigger="manual" splitBy="words">
-                        <h3 className="text-xl lg:text-[1.5rem] text-[#010101]">
+                        <h3 className="text-lg lg:text-2xl font-medium text-[var(--text-primary)]">
                             {project.title}
                         </h3>
                     </TextReveal>
                 </div>
             </div>
 
-            <div className="imageDiv absolute inset-0 h-full w-full overflow-hidden">
+            <div className="imageDiv absolute inset-0 h-full w-full overflow-hidden bg-[var(--bg-secondary)] border border-[var(--border-subtle)]">
                 <img
                     ref={imgRef}
                     style={{
@@ -131,6 +132,23 @@ function CarouselCard({
                     alt={project.title}
                     draggable={false}
                 />
+
+                {/* Subtle bottom gradient + category tag */}
+                <div className="
+                    absolute inset-x-0 bottom-0 p-4
+                    bg-gradient-to-t from-black/65 via-black/20 to-transparent
+                    flex items-center justify-between
+                    text-white
+                    opacity-90 md:opacity-0 md:group-hover:opacity-100
+                    transition-opacity duration-300
+                ">
+                    <span className="text-[10px] font-mono uppercase tracking-[0.16em]">
+                        {project.category}
+                    </span>
+                    <span className="text-[10px] font-mono tracking-[0.14em]">
+                        {project.year} ↗
+                    </span>
+                </div>
             </div>
         </div>
     )

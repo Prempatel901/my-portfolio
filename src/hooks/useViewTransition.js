@@ -20,7 +20,7 @@ const createStrips = () => {
   overlay.style.cssText = `
     position: fixed;
     inset: 0;
-    z-index: 40;
+    z-index: 150;
     pointer-events: none;
     display: flex;
   `;
@@ -30,7 +30,7 @@ const createStrips = () => {
     strip.style.cssText = `
       flex: 1;
       height: 100%;
-      background-color: #010101;
+      background-color: var(--transition-strip, #111111);
       will-change: transform;
     `;
     overlay.appendChild(strip);
@@ -54,7 +54,7 @@ const useViewTransition = () => {
 
       gsap.killTweensOf(strips);
 
-      // 1. Neeche se upar cover (bottom -> top)
+      // 1. Cover bottom -> top
       gsap.set(strips, {
         scaleY: 0,
         transformOrigin: 'bottom center',
@@ -62,29 +62,29 @@ const useViewTransition = () => {
 
       gsap.to(strips, {
         scaleY: 1,
-        duration: 0.58,
+        duration: 0.55,
         ease: 'power3.inOut',
-        stagger:{
-            each:0.06,
-            from:"edges"
+        stagger: {
+          each: 0.05,
+          from: 'edges',
         },
         onComplete: () => {
           router.push(href);
 
-          // 2. Exit: origin ko top pe lock karke upar se collapse
+          // 2. Reveal top -> bottom
           gsap.set(strips, {
             transformOrigin: 'top center',
           });
 
           gsap.to(strips, {
             scaleY: 0,
-            duration: 0.7,
+            duration: 0.65,
             ease: 'power3.inOut',
-            delay: 0,
-             stagger:{
-            each:0.06,
-            from:"edges"
-        },
+            delay: 0.05,
+            stagger: {
+              each: 0.05,
+              from: 'edges',
+            },
             onComplete: () => {
               gsap.killTweensOf(strips);
               removeOverlay();
