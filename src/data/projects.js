@@ -71,7 +71,7 @@ export const projects = [
       "/insta2.png",
     heroImage:
       "/insta2.png",
-    liveUrl: "https://insta-clone.vercel.app",
+    liveUrl: "https://insta-clone.vercel.app/coming-soon",
     codeUrl: "https://github.com/Prempatel901",
     gallery: [
       "/insta3.png",
