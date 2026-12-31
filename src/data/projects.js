@@ -88,7 +88,7 @@ export const projects = [
     title: "Zeno",
     subtitle: "AI Conversational Chatbot",
     category: "AI & Automation",
-    year: "2025",
+    year: "2026",
     role: "AI Integration, Full-Stack Development",
     description:
       "An intelligent conversational chatbot designed for fast, context-aware responses and a clean chat interface.",
